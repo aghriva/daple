@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QX0DSSLB6T"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-QX0DSSLB6T');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DAPLE — skate culture, streetwear essentials, and everyday uniform." />
+  <title>DAPLE — Skate & Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero-banner" aria-label="DAPLE Skate and Streetwear">
+    <img src="daple-home-hero.png" alt="DAPLE Skate & Streetwear. Ride the edge, conquer the street. Freedom in every motion." />
+    <a class="hero-order-link" href="#shop" aria-label="Order now"></a>
+  </section>
+
+  <header>
+    <nav class="nav">
+      <a class="logo" href="#">DAPLE.</a>
+      <div class="navlinks"><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#newsletter">Community</a></div>
+      <div class="navright"><a class="nav-action" href="#shop">New drop ↗</a><button class="cart-btn" id="openCart">Bag <span class="cart-count" id="cartCount">0</span></button></div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="ticker"><span>SKATE YOUR WAY ✳ STAY OUTSIDE ✳ DAPLE DEPT. ✳ NO RULES, JUST LINES ✳ </span><span>SKATE YOUR WAY ✳ STAY OUTSIDE ✳ DAPLE DEPT. ✳ NO RULES, JUST LINES ✳ </span></div>
+
+    <section class="section" id="shop">
+      <div class="section-head">
+        <div><div class="section-kicker">Drop 001 / Essentials</div><h2>Fresh off<br>the curb.</h2></div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="tops">Tops</button><button class="filter" data-filter="bottoms">Bottoms</button><button class="filter" data-filter="accessories">Accessories</button><button class="filter" data-filter="skate">Skate</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div><div class="section-kicker">Not just a uniform</div><h2>Street is<br>the studio.</h2><p>DAPLE lahir dari budaya skate, musik, dan kehidupan jalanan. Kami percaya gaya bukan soal mengikuti aturan, tapi soal menemukan garis sendiri. Setiap piece dirancang untuk dipakai, bergerak, dan hidup di luar.</p><a class="primary-btn" href="#shop">Find your fit <span>↗</span></a></div>
+      <div class="manifesto-mark">DPL.</div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="section-kicker">Stay in the loop</div><h2>Get on the list.</h2><p>Drop terbaru, restock, dan kabar dari DAPLE. Langsung ke inbox kamu.</p>
+      <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Email address" required><button type="submit">JOIN ↗</button></form>
+      <div id="newsletterMessage" style="font-size:11px;margin-top:14px;color:#d5ff38"></div>
+    </section>
+  </main>
+
+  <footer><strong>DAPLE.</strong><span>Skate culture / Streetwear / Everyday uniform</span><span>© 2026 DAPLE DEPT.</span></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head"><h3>Your bag <span id="drawerCount">(0)</span></h3><button class="close" id="closeCart" aria-label="Tutup">&times;</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><span id="subtotal">Rp0</span></div><button class="checkout" id="checkoutBtn">Continue to checkout ↗</button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal">
+    <div class="modal-box">
+      <h3>Almost yours.</h3><p>Isi detail pengiriman. Ini masih demo storefront, jadi pesanan belum diproses ke payment gateway.</p>
+      <form id="checkoutForm"><input name="name" placeholder="Nama lengkap" required><input name="phone" placeholder="Nomor WhatsApp" required><input name="address" placeholder="Alamat lengkap" required><div class="modal-actions"><button type="button" class="cancel" id="cancelCheckout">Back</button><button class="confirm" type="submit">Place order</button></div></form>
+      <p id="orderMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
